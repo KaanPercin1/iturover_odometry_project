@@ -1,0 +1,4 @@
+wheel_radius: 0.135
+track_width: 0.84
+left_topic:  /drive_system_left_motors_feedbacks
+right_topic: /drive_system_right_motors_feedbacks

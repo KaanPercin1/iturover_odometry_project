@@ -1,0 +1,5 @@
+<launch>
+  <include file="$(find iturover_odometry_assignment)/launch/rosbag.launch"/>
+  <rosparam file="$(find iturover_odometry_assignment)/launch/params.yaml" command="load"/>
+  <node pkg="iturover_odometry_assignment" type="simple_odometry.py" name="simple_odometry" output="screen"/>
+</launch>
